@@ -1,0 +1,100 @@
+{
+  "placeholderImages": [
+    {
+      "id": "book-1",
+      "description": "Capa de romance clássico para Dom Casmurro",
+      "imageUrl": "https://picsum.photos/seed/classic-novel/400/600",
+      "imageHint": "classic novel"
+    },
+    {
+      "id": "book-2",
+      "description": "Capa introspectiva para A Hora da Estrela",
+      "imageUrl": "https://picsum.photos/seed/introspective-book/400/600",
+      "imageHint": "introspective book"
+    },
+    {
+      "id": "book-3",
+      "description": "Capa de jornada no deserto para O Alquimista",
+      "imageUrl": "https://picsum.photos/seed/desert-journey/400/600",
+      "imageHint": "desert journey"
+    },
+    {
+      "id": "book-4",
+      "description": "Capa de realismo mágico para Cem Anos de Solidão",
+      "imageUrl": "https://picsum.photos/seed/magical-realism/400/600",
+      "imageHint": "magical realism"
+    },
+    {
+      "id": "book-5",
+      "description": "Capa de paisagem de fantasia para O Senhor dos Anéis",
+      "imageUrl": "https://picsum.photos/seed/fantasy-landscape/400/600",
+      "imageHint": "fantasy landscape"
+    },
+    {
+      "id": "book-6",
+      "description": "Capa de cidade de ficção científica para Fahrenheit 451",
+      "imageUrl": "https://picsum.photos/seed/sci-fi-city/400/600",
+      "imageHint": "sci-fi city"
+    },
+    {
+      "id": "book-7",
+      "description": "Capa de comédia espacial para O Guia do Mochileiro das Galáxias",
+      "imageUrl": "https://picsum.photos/seed/space-comedy/400/600",
+      "imageHint": "space comedy"
+    },
+    {
+      "id": "book-8",
+      "description": "Capa de mapa histórico para Admirável Mundo Novo",
+      "imageUrl": "https://picsum.photos/seed/historical-map/400/600",
+      "imageHint": "historical map"
+    },
+    {
+      "id": "book-9",
+      "description": "Capa de paisagem seca para Vidas Secas",
+      "imageUrl": "https://picsum.photos/seed/dry-landscape/400/600",
+      "imageHint": "dry landscape"
+    },
+    {
+      "id": "book-10",
+      "description": "Capa com crianças na praia para Capitães da Areia",
+      "imageUrl": "https://picsum.photos/seed/beach-kids/400/600",
+      "imageHint": "beach kids"
+    },
+    {
+      "id": "book-11",
+      "description": "Capa de taverna de fantasia para O Nome do Vento",
+      "imageUrl": "https://picsum.photos/seed/fantasy-tavern/400/600",
+      "imageHint": "fantasy tavern"
+    },
+    {
+      "id": "book-12",
+      "description": "Capa de planeta desértico para Duna",
+      "imageUrl": "https://picsum.photos/seed/desert-planet/400/600",
+      "imageHint": "desert planet"
+    },
+    {
+      "id": "book-13",
+      "description": "Capa de biblioteca antiga para O Medo do Sábio",
+      "imageUrl": "https://picsum.photos/seed/old-library/400/600",
+      "imageHint": "old library"
+    },
+    {
+      "id": "book-14",
+      "description": "Capa de animais da fazenda para A Revolução dos Bichos",
+      "imageUrl": "https://picsum.photos/seed/farm-animals/400/600",
+      "imageHint": "farm animals"
+    },
+    {
+      "id": "book-15",
+      "description": "Capa de sociedade distópica para O Conto da Aia",
+      "imageUrl": "https://picsum.photos/seed/dystopian-society/400/600",
+      "imageHint": "dystopian society"
+    },
+    {
+      "id": "book-16",
+      "description": "Capa de palhaço assustador para IT: A Coisa",
+      "imageUrl": "https://picsum.photos/seed/scary-clown/400/600",
+      "imageHint": "scary clown"
+    }
+  ]
+}
